@@ -129,6 +129,11 @@ Full-stack platform built for performance, scalability, and search visibility.
 
 **Stack:** Next.js, Django, AWS, PostgreSQL
 
+### 🗳️ [Awam Dost Party](https://dostawamparty.vercel.app/)
+Public political party platform with news, blogs, media, manifesto and book sections, plus Postgres-backed memberships, feedback, uploads, CSV export, and a protected Next.js admin panel.
+
+**Stack:** Next.js, PostgreSQL, Vercel Blob, Tailwind CSS
+
 ### 🗺️ [Roam Around](https://layla.ai/)
 AI trip-planning experience powered by a modern full-stack architecture.
 
