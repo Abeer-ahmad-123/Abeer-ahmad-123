@@ -180,7 +180,7 @@ Full-stack operational platform built with React, Express, Redux, and MUI.
 
 <div align="center">
 
-<img width="49%" src="https://streak-stats.demolab.com?user=Abeer-ahmad-123&theme=tokyonight&hide_border=true" alt="Abeer's GitHub streak" />
+<img width="49%" src="https://streak-stats.vercel.app?user=Abeer-ahmad-123&amp;theme=tokyonight&amp;hide_border=true" alt="Abeer's GitHub streak" />
 
 </div>
 
