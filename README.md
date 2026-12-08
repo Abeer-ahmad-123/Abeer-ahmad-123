@@ -164,7 +164,7 @@ Responsive landing page for a Japan-based custom pillows and mattresses company,
 
 **Stack:** Next.js, Tailwind CSS
 
-### 🦷 Dental Huddle / OneHudl
+### 🦷 Dental Huddle / OneHudl(https://www.onehudl.com/)
 HIPAA-conscious dental practice operations workspace for huddles, schedules, intake, messaging, inventory, reporting, roles, audit logs, and secure workflows.
 
 **Stack:** React, TypeScript, Node.js, Express, PostgreSQL, Drizzle ORM, AWS S3
